@@ -78,7 +78,7 @@ export function App() {
         <Panel ref={key} place="key" {...ACCEPT} />
         <Final ref={final} />
       </div>
-      <main className={styles.scroll} aria-label="Vibetyper" />
+      <main className={styles.scroll} aria-label="Keychron" />
     </>
   );
 }

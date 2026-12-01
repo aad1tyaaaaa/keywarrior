@@ -19,7 +19,7 @@ export function Nav({ ref, active, onGo }: { ref: Ref<HTMLElement>; active: Sect
   return (
     <nav ref={ref} className={styles.nav}>
       <a href="#overview" className={styles.logo} onClick={go("overview")}>
-        <span>vibe</span>typer
+        <span>key</span>chron
       </a>
       <div className={styles.links}>
         {LINKS.map(([name, text]) => (
