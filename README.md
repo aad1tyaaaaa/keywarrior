@@ -1,4 +1,4 @@
-# Vibetyper
+# Keychron
 
 One-page product site for a fictional low-profile Mac keyboard with a "vibe row" (prompt, talk, reject, accept).
 A single fixed three.js scene sits under a fixed copy layer, and one scroll-driven timeline runs both.
